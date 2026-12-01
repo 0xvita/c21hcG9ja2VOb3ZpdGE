@@ -12,55 +12,47 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Novita =====
-[1]Novita      |09:18:58 | 30-11-2026| login OK @novitarastanty | score=3730 rank=2010
-[1]Novita      |09:18:58 | 30-11-2026| serverTime=2026-11-30T09:18:57.000Z local=2026-11-30T09:18:58.067Z
+[1]Novita      |16:54:47 | 01-12-2026| login OK @novitarastanty | score=3850 rank=1936
+[1]Novita      |16:54:47 | 01-12-2026| serverTime=2026-12-01T16:54:46.000Z local=2026-12-01T16:54:47.090Z
 --> [1]Novita menjalankan: Claim Daily
-[1]Novita      |09:18:59 | 30-11-2026| daily: OK +10 poin score=3740
---> [1]Novita menjalankan: Auto All Tasks (11 pending)
-[1]Novita      |09:19:01 | 30-11-2026| [1/11] 149030a6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/novitarastanty/status/2127331178354928841
-[1]Novita      |09:19:01 | 30-11-2026| delay 10s...
-[1]Novita      |09:19:13 | 30-11-2026| [2/11] 4a2c2fc4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/novitarastanty/status/2127331064283508738
-[1]Novita      |09:19:13 | 30-11-2026| delay 10s...
-[1]Novita      |09:19:25 | 30-11-2026| [3/11] 1b6a1e76 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/novitarastanty/status/2127331248094664964
-[1]Novita      |09:19:25 | 30-11-2026| delay 10s...
-[1]Novita      |09:19:37 | 30-11-2026| [4/11] 435444af (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/novitarastanty/status/2127331177855497187
-[1]Novita      |09:19:37 | 30-11-2026| delay 10s...
-[1]Novita      |09:19:49 | 30-11-2026| [5/11] b894c6c0 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/novitarastanty/status/2127331248837747517
-[1]Novita      |09:19:49 | 30-11-2026| delay 10s...
-[1]Novita      |09:20:01 | 30-11-2026| [6/11] a77eaf84 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/novitarastanty/status/2127331445493817416
-[1]Novita      |09:20:01 | 30-11-2026| delay 10s...
-[1]Novita      |09:20:13 | 30-11-2026| [7/11] 2331b263 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/novitarastanty/status/2127331281117234191
-[1]Novita      |09:20:13 | 30-11-2026| delay 10s...
-[1]Novita      |09:20:25 | 30-11-2026| [8/11] 1a6f7aeb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/novitarastanty/status/2127331365506558950
-[1]Novita      |09:20:25 | 30-11-2026| delay 10s...
-[1]Novita      |09:20:37 | 30-11-2026| [9/11] fefd4300 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/novitarastanty/status/2127331639158905760
-[1]Novita      |09:20:37 | 30-11-2026| delay 10s...
-[1]Novita      |09:20:48 | 30-11-2026| [10/11] cf66ed7b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/novitarastanty/status/2127331541978828912
-[1]Novita      |09:20:48 | 30-11-2026| delay 10s...
-[1]Novita      |09:21:00 | 30-11-2026| [11/11] 9e2b4046 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/novitarastanty/status/2127331503217564594
-[1]Novita      |09:21:00 | 30-11-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Novita      |09:21:02 | 30-11-2026| [1/1] 149030a6 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127268758955950 | proof=https://x.com/novitarastanty/status/2127331448056973506
+[1]Novita      |16:54:48 | 01-12-2026| daily: OK +10 poin score=3860
+--> [1]Novita menjalankan: Auto All Tasks (7 pending)
+[1]Novita      |16:54:50 | 01-12-2026| [1/7] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/novitarastanty/status/2127808189951537271
+[1]Novita      |16:54:50 | 01-12-2026| delay 10s...
+[1]Novita      |16:55:02 | 01-12-2026| [2/7] 826c8d44 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/novitarastanty/status/2127808179314998665
+[1]Novita      |16:55:02 | 01-12-2026| delay 10s...
+[1]Novita      |16:55:13 | 01-12-2026| [3/7] 72965619 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/novitarastanty/status/2127808200275467920
+[1]Novita      |16:55:13 | 01-12-2026| delay 10s...
+[1]Novita      |16:55:25 | 01-12-2026| [4/7] 8d0673cc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/novitarastanty/status/2127808269229464394
+[1]Novita      |16:55:25 | 01-12-2026| delay 10s...
+[1]Novita      |16:55:37 | 01-12-2026| [5/7] 4a551cbc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/novitarastanty/status/2127808473316692020
+[1]Novita      |16:55:37 | 01-12-2026| delay 10s...
+[1]Novita      |16:55:49 | 01-12-2026| [6/7] 8ce4ff00 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/novitarastanty/status/2127808387823445904
+[1]Novita      |16:55:49 | 01-12-2026| delay 10s...
+[1]Novita      |16:56:01 | 01-12-2026| [7/7] dff7095a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/novitarastanty/status/2127808438577410019
+[1]Novita      |16:56:01 | 01-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Novita      |16:56:02 | 01-12-2026| [1/1] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127700602088309 | proof=https://x.com/novitarastanty/status/2127808401495646438
 --> [1]Novita menjalankan: Watch Anime
-[1]Novita      |09:21:02 | 30-11-2026| watch: semua video sudah completed
+[1]Novita      |16:56:03 | 01-12-2026| watch: semua video sudah completed
 --> [1]Novita menjalankan: Read Article
-[1]Novita      |09:21:04 | 30-11-2026| news: 35/35 artikel selesai dibaca
-[1]Novita      |09:21:05 | 30-11-2026| mint eligibility: {"userId":"1711696802859388928","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
-[1]Novita      |09:21:05 | 30-11-2026| news: semua artikel sudah dibaca
+[1]Novita      |16:56:04 | 01-12-2026| news: 35/35 artikel selesai dibaca
+[1]Novita      |16:56:05 | 01-12-2026| mint eligibility: {"userId":"1711696802859388928","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
+[1]Novita      |16:56:05 | 01-12-2026| news: semua artikel sudah dibaca
 --> [1]Novita menjalankan: Quiz Anime
 --> [1]Novita menjalankan: Music Missions (realtime, bisa lama!)
-[1]Novita      |09:21:06 | 30-11-2026| music: kedua misi sudah tercapai, stop
-[1]Novita      |09:21:06 | 30-11-2026| mission music-listens-10: sudah diklaim
-[1]Novita      |09:21:06 | 30-11-2026| mission music-minutes-30: sudah diklaim
-[1]Novita      |09:21:06 | 30-11-2026| mission anime-completed-3: sudah diklaim
+[1]Novita      |16:56:06 | 01-12-2026| music: kedua misi sudah tercapai, stop
+[1]Novita      |16:56:06 | 01-12-2026| mission music-listens-10: sudah diklaim
+[1]Novita      |16:56:06 | 01-12-2026| mission music-minutes-30: sudah diklaim
+[1]Novita      |16:56:06 | 01-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Novita menjalankan: Claim Missions
-[1]Novita      |09:21:07 | 30-11-2026| mission music-listens-10: sudah diklaim
-[1]Novita      |09:21:07 | 30-11-2026| mission music-minutes-30: sudah diklaim
-[1]Novita      |09:21:07 | 30-11-2026| mission anime-completed-3: sudah diklaim
+[1]Novita      |16:56:07 | 01-12-2026| mission music-listens-10: sudah diklaim
+[1]Novita      |16:56:07 | 01-12-2026| mission music-minutes-30: sudah diklaim
+[1]Novita      |16:56:07 | 01-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Novita menjalankan: Check Eligibility
 
 --- eligibility [1]Novita ---
-  @novitarastanty | score=3730 rank=2010
-  tasks    [########------------] 8/19
+  @novitarastanty | score=3850 rank=1936
+  tasks    [##############------] 15/22
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -71,17 +63,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Novita menjalankan: Read Manga
-[1]Novita      |09:21:09 | 30-11-2026| manga: 0/13 chapter belum completed
+[1]Novita      |16:56:09 | 01-12-2026| manga: 0/13 chapter belum completed
 --> [1]Novita menjalankan: Get Gift
-[1]Novita      |09:21:13 | 30-11-2026| gift: 3/12 belum diterima
-[1]Novita      |09:21:14 | 30-11-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Novita      |09:21:17 | 30-11-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Novita      |09:21:19 | 30-11-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Novita      |16:56:11 | 01-12-2026| gift: 3/12 belum diterima
+[1]Novita      |16:56:12 | 01-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Novita      |16:56:15 | 01-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Novita      |16:56:17 | 01-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Novita menjalankan: Setup Profile
-[1]Novita      |09:21:22 | 30-11-2026| profile: bio="https://x.com/novitarastanty" fav=amato rewardAt=1791686543
-[1]Novita      |09:21:22 | 30-11-2026| profile: bonus sudah diklaim, skip
+[1]Novita      |16:56:20 | 01-12-2026| profile: bio="https://x.com/novitarastanty" fav=amato rewardAt=1791686543
+[1]Novita      |16:56:20 | 01-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Novita menjalankan: Bind Wallet
-[1]Novita      |09:21:22 | 30-11-2026| wallet: sudah terikat FGSV2uTKkV... (solana)
+[1]Novita      |16:56:20 | 01-12-2026| wallet: sudah terikat FGSV2uTKkV... (solana)
 
 == RINGKASAN ==
-- Novita: daily=claimed | tasks OK 12/12 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Novita: daily=claimed | tasks OK 8/8 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
