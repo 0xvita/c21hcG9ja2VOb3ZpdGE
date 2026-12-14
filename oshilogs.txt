@@ -12,39 +12,35 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Novita =====
-[1]Novita      |14:02:02 | 13-12-2026| login OK @novitarastanty | score=4610 rank=952
-[1]Novita      |14:02:02 | 13-12-2026| serverTime=2026-12-13T14:02:02.000Z local=2026-12-13T14:02:02.830Z
+[1]Novita      |15:06:23 | 14-12-2026| login OK @novitarastanty | score=4640 rank=939
+[1]Novita      |15:06:23 | 14-12-2026| serverTime=2026-12-14T15:06:23.000Z local=2026-12-14T15:06:23.415Z
 --> [1]Novita menjalankan: Claim Daily
-[1]Novita      |14:02:03 | 13-12-2026| daily: sudah klaim (already=true) score=4610
---> [1]Novita menjalankan: Auto All Tasks (3 pending)
-[1]Novita      |14:02:05 | 13-12-2026| [1/3] 77d2c049 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"77d2c049-10da-4b0e-becf-35010582b6f7","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213194333083786 | proof=https://x.com/novitarastanty/status/2132113237114630138
-[1]Novita      |14:02:05 | 13-12-2026| delay 10s...
-[1]Novita      |14:02:16 | 13-12-2026| [2/3] c2d23f78 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"77d2c049-10da-4b0e-becf-35010582b6f7","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213194333083786 | proof=https://x.com/novitarastanty/status/2132113355663920218
-[1]Novita      |14:02:16 | 13-12-2026| delay 10s...
-[1]Novita      |14:02:27 | 13-12-2026| [3/3] f1ce7e3e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"77d2c049-10da-4b0e-becf-35010582b6f7","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213194333083786 | proof=https://x.com/novitarastanty/status/2132113389585331915
-[1]Novita      |14:02:27 | 13-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Novita      |14:02:28 | 13-12-2026| [1/1] 77d2c049 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"77d2c049-10da-4b0e-becf-35010582b6f7","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2131943330837868 | proof=https://x.com/novitarastanty/status/2132113629125186996
+[1]Novita      |15:06:25 | 14-12-2026| daily: OK +10 poin score=4650
+--> [1]Novita menjalankan: Auto All Tasks (1 pending)
+[1]Novita      |15:06:27 | 14-12-2026| [1/1] 03cfc20b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"03cfc20b-6e3d-4d52-bdb3-052f3e1b0ec1","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213229027945372 | proof=https://x.com/novitarastanty/status/2132492020541603609
+[1]Novita      |15:06:27 | 14-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Novita      |15:06:29 | 14-12-2026| [1/1] 03cfc20b (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"03cfc20b-6e3d-4d52-bdb3-052f3e1b0ec1","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2132290279453720 | proof=https://x.com/novitarastanty/status/2132492034726424726
 --> [1]Novita menjalankan: Watch Anime
-[1]Novita      |14:02:28 | 13-12-2026| watch: semua video sudah completed
+[1]Novita      |15:06:30 | 14-12-2026| watch: semua video sudah completed
 --> [1]Novita menjalankan: Read Article
-[1]Novita      |14:02:30 | 13-12-2026| news: 38/38 artikel selesai dibaca
-[1]Novita      |14:02:30 | 13-12-2026| mint eligibility: {"userId":"1711696802859388928","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
-[1]Novita      |14:02:30 | 13-12-2026| news: semua artikel sudah dibaca
+[1]Novita      |15:06:30 | 14-12-2026| news: 38/38 artikel selesai dibaca
+[1]Novita      |15:06:32 | 14-12-2026| mint eligibility: {"userId":"1711696802859388928","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
+[1]Novita      |15:06:32 | 14-12-2026| news: semua artikel sudah dibaca
 --> [1]Novita menjalankan: Quiz Anime
 --> [1]Novita menjalankan: Music Missions (realtime, bisa lama!)
-[1]Novita      |14:02:31 | 13-12-2026| music: kedua misi sudah tercapai, stop
-[1]Novita      |14:02:31 | 13-12-2026| mission music-listens-10: sudah diklaim
-[1]Novita      |14:02:31 | 13-12-2026| mission music-minutes-30: sudah diklaim
-[1]Novita      |14:02:31 | 13-12-2026| mission anime-completed-3: sudah diklaim
+[1]Novita      |15:06:35 | 14-12-2026| music: kedua misi sudah tercapai, stop
+[1]Novita      |15:06:36 | 14-12-2026| mission music-listens-10: sudah diklaim
+[1]Novita      |15:06:36 | 14-12-2026| mission music-minutes-30: sudah diklaim
+[1]Novita      |15:06:36 | 14-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Novita menjalankan: Claim Missions
-[1]Novita      |14:02:32 | 13-12-2026| mission music-listens-10: sudah diklaim
-[1]Novita      |14:02:32 | 13-12-2026| mission music-minutes-30: sudah diklaim
-[1]Novita      |14:02:32 | 13-12-2026| mission anime-completed-3: sudah diklaim
+[1]Novita      |15:06:36 | 14-12-2026| mission music-listens-10: sudah diklaim
+[1]Novita      |15:06:36 | 14-12-2026| mission music-minutes-30: sudah diklaim
+[1]Novita      |15:06:36 | 14-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Novita menjalankan: Check Eligibility
 
 --- eligibility [1]Novita ---
-  @novitarastanty | score=4610 rank=952
-  tasks    [##########----------] 3/6
+  @novitarastanty | score=4640 rank=939
+  tasks    [#############-------] 2/3
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -55,17 +51,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Novita menjalankan: Read Manga
-[1]Novita      |14:02:34 | 13-12-2026| manga: 0/13 chapter belum completed
+[1]Novita      |15:06:40 | 14-12-2026| manga: 0/13 chapter belum completed
 --> [1]Novita menjalankan: Get Gift
-[1]Novita      |14:02:35 | 13-12-2026| gift: 3/12 belum diterima
-[1]Novita      |14:02:36 | 13-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Novita      |14:02:38 | 13-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Novita      |14:02:40 | 13-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Novita      |15:06:44 | 14-12-2026| gift: 3/12 belum diterima
+[1]Novita      |15:06:45 | 14-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Novita      |15:06:48 | 14-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Novita      |15:06:52 | 14-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Novita menjalankan: Setup Profile
-[1]Novita      |14:02:43 | 13-12-2026| profile: bio="https://x.com/novitarastanty" fav=amato rewardAt=1791686543
-[1]Novita      |14:02:43 | 13-12-2026| profile: bonus sudah diklaim, skip
+[1]Novita      |15:06:55 | 14-12-2026| profile: bio="https://x.com/novitarastanty" fav=amato rewardAt=1791686543
+[1]Novita      |15:06:55 | 14-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Novita menjalankan: Bind Wallet
-[1]Novita      |14:02:43 | 13-12-2026| wallet: sudah terikat FGSV2uTKkV... (solana)
+[1]Novita      |15:06:58 | 14-12-2026| wallet: sudah terikat FGSV2uTKkV... (solana)
 
 == RINGKASAN ==
-- Novita: daily=already | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Novita: daily=claimed | tasks OK 2/2 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
